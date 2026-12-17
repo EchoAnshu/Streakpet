@@ -1,5 +1,4 @@
 ![StreakPet](./banner.png)
-
 # StreakPet
 
 A lightweight, offline-first habit tracker with a virtual pet, built as a Progressive Web App (PWA). One codebase runs on phones and laptops.
